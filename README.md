@@ -19,11 +19,11 @@
 <p align="center">
   <a href="https://linkedin.com/in/riya-varyani-883a3730a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="https://leetcode.com/Riya_Varyani"><img src="https://img.shields.io/badge/LeetCode-Riya__Varyani-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
-  <a href="https://claude.ai/artifact/GeKyjWaYjS458Ema3m8Wqd"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://riyavaryani2006.github.io"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  🌐 <b><a href="https://claude.ai/artifact/GeKyjWaYjS458Ema3m8Wqd">See my full portfolio</a></b>: projects, experience, certificates and skills in one place.
+  🌐 <b><a href="https://riyavaryani2006.github.io">See my full portfolio</a></b>: projects, experience, certificates and skills in one place.
 </p>
 
 ---
@@ -124,7 +124,7 @@ Ongoing               Class Representative     Jaipur National University
 
 ## Connect
 
-I'm open to internships, hackathon teams and open-source collaboration. The best way to reach me is [LinkedIn](https://linkedin.com/in/riya-varyani-883a3730a) or [email](mailto:rvaryani173@gmail.com). More about my work is on my [portfolio](https://claude.ai/artifact/GeKyjWaYjS458Ema3m8Wqd).
+I'm open to internships, hackathon teams and open-source collaboration. The best way to reach me is [LinkedIn](https://linkedin.com/in/riya-varyani-883a3730a) or [email](mailto:rvaryani173@gmail.com). More about my work is on my [portfolio](https://riyavaryani2006.github.io).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt=""/>
 
