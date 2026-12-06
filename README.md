@@ -19,7 +19,11 @@
 <p align="center">
   <a href="https://linkedin.com/in/riya-varyani-883a3730a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="https://leetcode.com/Riya_Varyani"><img src="https://img.shields.io/badge/LeetCode-Riya__Varyani-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-Coming%20soon-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://claude.ai/artifact/GeKyjWaYjS458Ema3m8Wqd"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  🌐 <b><a href="https://claude.ai/artifact/GeKyjWaYjS458Ema3m8Wqd">See my full portfolio</a></b>: projects, experience, certificates and skills in one place.
 </p>
 
 ---
@@ -43,7 +47,7 @@ Each one starts with a real problem, so that's how I describe them.
 |---|---|---|---|
 | 🛡️ **Runtime Integrity Engine**<br><sub>🥈 2nd prize, Technorazz 2026</sub> | How do you know a remote agent hasn't been tampered with? | Signed fingerprints (Ed25519) anchored on-chain, built in 10 hours with Team Sakura | `Java` `Solidity` |
 | 🤧 **[Allergy Risk Insights](https://github.com/riyavaryani2006/Allergy-Risk-Insights)** | Allergy risk is hard to judge from scattered factors | ML models behind an interactive Streamlit dashboard | `Python` `Streamlit` `ML` |
-| 🌫️ **Smog Helper** | Raw air quality numbers don't tell people what to do | Plain-language guidance, vanilla JS, 16 unit tests | `JavaScript` |
+| 🌫️ **Smog Helper**<br><sub>[Live](https://lnkd.in/gB7_N_GJ) · [Source](https://lnkd.in/ghPTvRQB)</sub> | Raw air quality numbers don't tell people what to do | Plain-language guidance, vanilla JS, 16 unit tests | `JavaScript` |
 ---
 
 ## Toolbox
@@ -120,7 +124,7 @@ Ongoing               Class Representative     Jaipur National University
 
 ## Connect
 
-I'm open to internships, hackathon teams and open-source collaboration. The best way to reach me is [LinkedIn](https://linkedin.com/in/riya-varyani-883a3730a).
+I'm open to internships, hackathon teams and open-source collaboration. The best way to reach me is [LinkedIn](https://linkedin.com/in/riya-varyani-883a3730a) or [email](mailto:rvaryani173@gmail.com). More about my work is on my [portfolio](https://claude.ai/artifact/GeKyjWaYjS458Ema3m8Wqd).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" alt=""/>
 
