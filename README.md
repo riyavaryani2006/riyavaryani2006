@@ -61,14 +61,6 @@ ML-powered web app that estimates allergy risk and presents insights through an 
 Helps people make sense of urban air quality data and act on it. Built in vanilla JavaScript with a 16-test unit suite.
 `JavaScript` `Unit Testing`
 
-### 🐾 Animal Disease Prediction
-ML-based predictor that suggests likely animal diseases from symptoms.
-`Python` `Machine Learning`
-
-### 🎙️ Indic Voice Agent (Team Sakura)
-Real-time voice agent concept for Indian vernacular and code-switched speech, built on the Gemini Live API.
-`Gemini Live API` `Voice AI`
-
 > 🔗 Add repo / demo links for the projects above as you publish them.
 
 ---
