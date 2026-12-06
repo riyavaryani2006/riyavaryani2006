@@ -72,10 +72,8 @@ Each one starts with a real problem, so that's how I describe them.
 ## Experience
 
 ```
-Aug 2025 ─ May 2026   Student Ambassador       StaxTech
-Apr 2026 ─ Jun 2026   Intern · Python          upSkill Campus (remote)
+Apr 2026 ─ Jun 2026   ML Intern · Python          upSkill Campus (remote)
 May 2026 ─ Jun 2026   Intern · C++ and OOP     Thiranex (remote)
-Ongoing               Class Representative     Jaipur National University
 ```
 
 ---
@@ -86,7 +84,7 @@ Ongoing               Class Representative     Jaipur National University
 <summary><b>Certificates and badges</b></summary>
 <br>
 
-- **Cloud and AI:** Google Cloud Gen AI Academy APAC 2026 (Cohort 1), Gen AI Academy Cohort 3 Ideathon, Prompt Engineering for Everyone
+- **Cloud and AI:** Google Cloud Gen AI Academy APAC 2026 (Cohort 1), Gen AI Academy Cohort 3 Ideathon
 - **Data and coding:** Tata Data Analysis Simulation and Deloitte Simulation (Forage), HackerRank 5★ Python, LeetCode Data Navigator badge
 - **Community:** CampusCrew 100K Milestone Honor
 
