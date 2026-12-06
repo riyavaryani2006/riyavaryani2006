@@ -29,19 +29,19 @@
 
 **Languages**
 
-![Java](https://skillicons.dev/icons?i=java,python,c,cpp,js,r)
+![Java](https://skillicons.dev/icons?i=java,python,c,cpp,js)
 
 **Tools**
 
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,linux)
+![Tools](https://skillicons.dev/icons?i=git,github)
 
 **Technologies**
 
-![Tech](https://skillicons.dev/icons?i=flask,solidity,gcp)
+![Tech](https://skillicons.dev/icons?i=solidity,gcp) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini_Live_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 **Database**
 
-![DB](https://skillicons.dev/icons?i=postgres,mysql)
+![DB](https://skillicons.dev/icons?i=postgres)
 
 ---
 
