@@ -8,22 +8,22 @@
 </p>
 
 <p align="center">
+  <a href="https://riyavaryani2006.github.io"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20VIEW%20MY%20PORTFOLIO-8B5CF6?style=for-the-badge"/></a>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/riya-varyani-883a3730a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://leetcode.com/Riya_Varyani"><img src="https://img.shields.io/badge/LeetCode-Riya__Varyani-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
+  <a href="mailto:rvaryani173@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
+</p>
+
+<p align="center">
   <a href="#now">Now</a> ·
   <a href="#projects">Projects</a> ·
   <a href="#toolbox">Toolbox</a> ·
   <a href="#experience">Experience</a> ·
   <a href="#proof-of-work">Proof of work</a> ·
   <a href="#connect">Connect</a>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/riya-varyani-883a3730a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/Riya_Varyani"><img src="https://img.shields.io/badge/LeetCode-Riya__Varyani-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
-  <a href="https://riyavaryani2006.github.io"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-8B5CF6?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  🌐 <b><a href="https://riyavaryani2006.github.io">See my full portfolio</a></b>: projects, experience, certificates and skills in one place.
 </p>
 
 ---
@@ -33,7 +33,6 @@
 | Status | What |
 |---|---|
 | 🔧 **Building** | Upgrades to [Allergy Risk Insights](https://github.com/riyavaryani2006/Allergy-Risk-Insights) |
-| 🎙️ **Designing** | A real-time Indic voice agent on the Gemini Live API (Team Sakura) |
 | 📚 **Learning** | Google Cloud, Generative AI, and systems design |
 | 🧩 **Practising** | Problem solving on [LeetCode](https://leetcode.com/Riya_Varyani) |
 
@@ -48,6 +47,9 @@ Each one starts with a real problem, so that's how I describe them.
 | 🛡️ **Runtime Integrity Engine**<br><sub>🥈 2nd prize, Technorazz 2026</sub> | How do you know a remote agent hasn't been tampered with? | Signed fingerprints (Ed25519) anchored on-chain, built in 10 hours with Team Sakura | `Java` `Solidity` |
 | 🤧 **[Allergy Risk Insights](https://github.com/riyavaryani2006/Allergy-Risk-Insights)** | Allergy risk is hard to judge from scattered factors | ML models behind an interactive Streamlit dashboard | `Python` `Streamlit` `ML` |
 | 🌫️ **Smog Helper**<br><sub>[Live](https://lnkd.in/gB7_N_GJ) · [Source](https://lnkd.in/ghPTvRQB)</sub> | Raw air quality numbers don't tell people what to do | Plain-language guidance, vanilla JS, 16 unit tests | `JavaScript` |
+
+<p align="center"><sub>Full write-ups, certificates and more on my <a href="https://riyavaryani2006.github.io"><b>portfolio</b></a>.</sub></p>
+
 ---
 
 ## Toolbox
@@ -71,10 +73,10 @@ Each one starts with a real problem, so that's how I describe them.
 
 ## Experience
 
-```
-Apr 2026 ─ Jun 2026   ML Intern · Python          upSkill Campus (remote)
-May 2026 ─ Jun 2026   Intern · C++ and OOP     Thiranex (remote)
-```
+| Period | Role | Organization |
+|---|---|---|
+| Apr – Jun 2026 | ML Intern (Python) | upSkill Campus · remote |
+| May – Jun 2026 | Intern (C++ and OOP) | Thiranex · remote |
 
 ---
 
